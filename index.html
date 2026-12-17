@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>燃体系统 · 把健身练成一场升级</title>
+  <meta name="description" content="像小说里的系统一样：每日 06:00 发布健身任务、六维属性奖励、未完成扣属性处罚，支持系统人格、连续契约、每日奇遇、系统商店、动作图鉴与数据面板，也可深度自定义训练并分享。">
+  <meta name="theme-color" content="#060d1a">
+  <meta name="color-scheme" content="dark">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="燃体系统">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./css/app.css">
+</head>
+<body>
+  <div class="stage">
+    <div class="stage-bg" aria-hidden="true">
+      <span class="st-glow g1"></span>
+      <span class="st-glow g2"></span>
+      <span class="st-glow g3"></span>
+      <span class="st-grid"></span>
+      <span class="st-noise"></span>
+    </div>
+
+    <aside class="stage-side stage-left" aria-hidden="true">
+      <div class="side-eyebrow"><span class="side-line"></span>PERSONAL EVOLUTION SYSTEM</div>
+      <h1 class="side-title">把每一次训练，<br>变成看得见的<span>成长</span>。</h1>
+      <p class="side-sub">像小说里的「系统」一样，每天为你发布任务、结算属性、记录蜕变。没有多余的社交，只有一个越来越强的你。</p>
+      <ul class="side-features">
+        <li>
+          <span class="sf-no">01</span>
+          <div><b>每日任务</b><small>按目标、体能与时间，自动生成今天的训练课表</small></div>
+        </li>
+        <li>
+          <span class="sf-no">02</span>
+          <div><b>六维属性</b><small>颜值 · 身材 · 体力 · 力量 · 耐力 · 柔韧，练哪涨哪</small></div>
+        </li>
+        <li>
+          <span class="sf-no">03</span>
+          <div><b>自定义训练协议</b><small>自重 / 器械 / 有氧 / 拉伸自由编排，周期排期、超级组、循环训练与分享码</small></div>
+        </li>
+        <li>
+          <span class="sf-no">04</span>
+          <div><b>契约 · 奇遇 · 商店</b><small>系统人格、连续契约、每日奇遇、系统终端与商店；每日 06:00 刷新，未完成按 50% 扣除属性</small></div>
+        </li>
+      </ul>
+      <div class="side-meta"><span>RANTI SYSTEM</span><i></i><span>v1.3.0</span><i></i><span>LOCAL-FIRST</span></div>
+    </aside>
+
+    <div class="app-shell" id="app-shell">
+      <div class="app-bg" aria-hidden="true">
+        <span class="bg-orb o1"></span>
+        <span class="bg-orb o2"></span>
+        <span class="bg-orb o3"></span>
+        <span class="bg-grid"></span>
+        <span class="bg-bot-glow"></span>
+      </div>
+      <div id="app-root" class="app-root"></div>
+      <div id="training-root"></div>
+      <div id="sheet-root"></div>
+      <div id="editor-root"></div>
+      <div id="modal-root"></div>
+      <div id="toast-root" aria-live="polite"></div>
+      <canvas id="fx-canvas" aria-hidden="true"></canvas>
+    </div>
+
+    <aside class="stage-side stage-right" aria-hidden="true">
+      <div class="hud-card">
+        <div class="hud-head"><span class="hud-dot"></span><span>SYSTEM ONLINE</span><em>RANTI · 01</em></div>
+        <div class="hud-rows">
+          <div><span>REFRESH CYCLE</span><b>每日 06:00 · 结算前一日</b></div>
+          <div><span>REWARD ENGINE</span><b>属性点 · 未完成 50% 反噬</b></div>
+          <div><span>CUSTOM PROTOCOL</span><b>周期排期 · 超级组 · 循环训练</b></div>
+          <div><span>SYSTEM PERSONA</span><b>冷静机械 · 毒舌督促 · 温柔陪伴</b></div>
+        </div>
+      </div>
+      <div class="hud-card">
+        <div class="hud-kicker">SIX DIMENSIONS</div>
+        <div class="hud-dims">
+          <span>颜值</span><span>身材</span><span>体力</span>
+          <span>力量</span><span>耐力</span><span>柔韧</span>
+        </div>
+      </div>
+      <blockquote class="hud-quote">
+        “系统只能发布任务，<br>完成蜕变的永远是你自己。”
+      </blockquote>
+      <div class="hud-foot"><span></span>PRIVATE · OFFLINE · NO ACCOUNT</div>
+    </aside>
+  </div>
+
+  <noscript>
+    <div class="noscript">燃体系统需要启用 JavaScript 才能运行，请在浏览器设置中开启后刷新页面。</div>
+  </noscript>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "name": "ranti-system",
+  "version": "1.3.0",
+  "private": true,
+  "type": "module",
+  "description": "燃体系统 · 像网络小说「系统」一样的每日健身任务 App（06:00 刷新 / 六维属性 / 违约处罚 / 自定义周计划与 RT2 压缩分享码 / 系统人格 / 连续契约 / 每日奇遇 / 系统终端与商店 / 数据面板 / 安卓 Capacitor 壳）",
+  "scripts": {
+    "start": "python -m http.server 4173 --bind 127.0.0.1",
+    "test": "node tests/core.test.js",
+    "test:e2e": "node tests/e2e.mjs",
+    "test:all": "node tests/core.test.js && node tests/e2e.mjs",
+    "icons": "node tools/make-icons.mjs",
+    "www:build": "node tools/build-native.mjs",
+    "cap:sync": "node tools/build-native.mjs && cap sync android",
+    "cap:copy": "node tools/build-native.mjs && cap copy android",
+    "cap:add": "node tools/build-native.mjs && cap add android",
+    "cap:open": "cap open android",
+    "android:apk": "node tools/build-native.mjs && cap sync android && cd android && gradlew.bat assembleDebug"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1",
+    "esbuild": "^0.28.2",
+    "pako": "^3.0.3",
+    "playwright-core": "^1.49.0",
+    "qrcode-generator": "^1.4.4"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/filesystem": "^8.1.6",
+    "@capacitor/local-notifications": "^8.3.1",
+    "@capacitor/share": "^8.0.3",
+    "@capacitor/status-bar": "^8.0.4"
+  }
+}

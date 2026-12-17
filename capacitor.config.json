@@ -1,0 +1,27 @@
+{
+  "appId": "com.ranti.system",
+  "appName": "燃体系统",
+  "webDir": "www",
+  "backgroundColor": "#060d1a",
+  "android": {
+    "backgroundColor": "#060d1a",
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_ranti",
+      "iconColor": "#57b6ff"
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#060d1a",
+      "overlaysWebView": false
+    },
+    "SystemBars": {
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover",
+      "style": "DARK"
+    }
+  }
+}

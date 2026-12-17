@@ -1,0 +1,19 @@
+# 依赖与生成物
+node_modules/
+www/
+
+# Capacitor / Android 构建产物
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
+android/local.properties
+android/.idea/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.log
